@@ -1,5 +1,5 @@
 
-/* Income Management Page */
+
 
 .income-page {
   padding: 25px;
@@ -7,7 +7,7 @@
   color: #1e293b;
 }
 
-/* Heading */
+
 
 .income-heading {
   display: flex;
@@ -35,7 +35,7 @@
   border-radius: 12px;
 }
 
-/* Summary Card */
+
 
 .income-summary-card {
   display: flex;
@@ -70,7 +70,7 @@
   font-weight: 700;
 }
 
-/* Income List */
+
 
 .income-list-card {
   background: #fff;
@@ -118,7 +118,7 @@
   background: #15803d;
 }
 
-/* Table */
+
 
 .income-table-wrapper {
   width: 100%;
@@ -154,7 +154,7 @@
   font-weight: 700;
 }
 
-/* Empty State */
+
 
 .income-empty {
   text-align: center;
@@ -176,7 +176,7 @@
   font-size: 14px;
 }
 
-/* Responsive */
+
 
 @media (max-width: 600px) {
   .income-page {
